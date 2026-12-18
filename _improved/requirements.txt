@@ -1,0 +1,2 @@
+jupyter-contrib-nbextensions==0.5.1
+plotly==5.9.0
